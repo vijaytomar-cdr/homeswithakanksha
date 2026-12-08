@@ -5,11 +5,11 @@
     "sourceDataUrl": "https://redfin-public-data.s3.us-west-2.amazonaws.com/redfin_data_center/housing_market/monthly/all_cities.csv",
     "methodologyUrl": "https://www.redfin.com/news/data-center/methodology/",
     "sourceLastUpdated": "2026-11-03",
-    "checkedAt": "2026-12-01T08:31:47.151Z",
+    "checkedAt": "2026-12-08T06:05:47.606Z",
     "reportingPeriod": "3 months ending October 2026",
     "reportingPeriodISO": "2026-10",
     "freshness": "current",
-    "ageDays": 30,
+    "ageDays": 37,
     "maxDataAgeDays": 62
   },
   "markets": [
